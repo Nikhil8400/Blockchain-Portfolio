@@ -19,16 +19,18 @@ I’ve worked extensively with EVM-compatible chains, OpenZeppelin libraries, an
 
 | Platform | Contest | Rank | Vulnerabilities Found | Description |
 |----------|---------|------|------------------------|-------------|
+| Cantina | [Kuru-contracts](https://cantina.xyz/code/cdce21ba-b787-4df4-9c56-b31d085388e7/overview/leaderboard) | 1st-Rank | 1-Medium (1 Solo) | Kuru is a highly gas-efficient fully on-chain CLOB with backstop liquidity features. This combines the best of TradFi and DeFi together in order to trade both long-tail and short-tail assets seamlessly. |
 | Cantina | [Badger DAO](https://cantina.xyz/competitions/e1c0be8d-0c3d-485a-a446-a582beb120b1/leaderboard) | 3rd-Rank | 2-Medium (1 Solo) | Stability is a multi-chain DeFi platform that enables users to deploy capital into vaults with specialized yield-generating strategies. |
 | CodeHawks | [1 WP Project](https://codehawks.cyfrin.io/c/2024-11-one-world) | 7th | 1-High | Global capital market revolution using blockchain |
 | Sherlock | [Cork](https://audits.sherlock.xyz/contests/506?filter=results) | Top 10 | 2-High | Protocol for pricing, hedging, and trading risk |
 | Sherlock | [Debita V3](https://audits.sherlock.xyz/contests/627) | 12th | 4-Medium | NFT-based lending, marketplace, ve3.3 protocol |
 | Cantina | [Badger](https://cantina.xyz/competitions/f57ffb47-0ded-4f04-bcec-ecd7d47fad58/leaderboard) | Top-15 | 1-High, 1-Medium | The BSM (eBTC Stability Module) contract facilitates bi-directional exchange between eBTC and other BTC-denominated assets with no slippage. |
+| Cantina | [succinct-network](https://cantina.xyz/code/bd882748-077e-4e55-853f-f8df70109dbb/overview) | Top-20 | 1-High | The Succinct Prover Network (SPN) is a decentralized marketplace for zero-knowledge proof generation and verification.|
 | Sherlock | [ELFI](https://audits.sherlock.xyz/contests/329) | Top 25 | 1-High, 4-Medium | DeFi protocol |
 | Code4rena | [Trait Forge](https://code4rena.com/audits/2024-07-traitforge) | -- | 1-High, 2-Medium | NFT game |
 | CodeHawks | [Tadle](https://codehawks.cyfrin.io/c/2024-08-tadle?submissions) | -- | 2-High, 1-Medium, 3-Low | Pre-market infra |
 
-**🔍 Total Findings**: **25 High**, **26 Medium(2 Solo)**, **15 Low & Informational**
+**🔍 Total Findings**: **25 High**, **25 Medium(3 Solo)**, **18 Low & Informational**
 
 
 ---
