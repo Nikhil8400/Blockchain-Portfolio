@@ -30,7 +30,7 @@ I’ve worked extensively with EVM-compatible chains, OpenZeppelin libraries, an
 | Code4rena | [Trait Forge](https://code4rena.com/audits/2024-07-traitforge) | -- | 1-High, 2-Medium | NFT game |
 | CodeHawks | [Tadle](https://codehawks.cyfrin.io/c/2024-08-tadle?submissions) | -- | 2-High, 1-Medium, 3-Low | Pre-market infra |
 
-**🔍 Total Findings**: **25 High**, **25 Medium(3 Solo)**, **18 Low & Informational**
+**🔍 Total Findings**: **26 High**, **27 Medium(3 Solo)**, **18 Low & Informational**
 
 
 ---
